@@ -24,11 +24,12 @@ Unfinished
 
   At the root of the project, run:
 
-  `docker compose --profile app run app src/main.py --load /my/library`
+  * `xhost +SI:localuser:${USER}`
+  * `docker compose --profile app run app src/main.py --load /my/library`
   </details>
 
   <details>
-    <summary>Regular Install</summary>
+    <summary>Directly</summary>
 
   Unfinished
   </details>
