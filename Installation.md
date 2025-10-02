@@ -25,7 +25,7 @@ Unfinished
   At the root of the project, run:
 
   * `xhost +SI:localuser:${USER}`
-  * `docker compose --profile app run app src/main.py --load /my/library`
+  * `docker compose --profile app run app --load /my/library`
   </details>
 
   <details>
