@@ -1,3 +1,8 @@
+Prerequisites:
+* [Python 3.11](https://www.python.org/downloads/)
+* [Pip](https://pypi.org/project/pip/)
+
+
 <details>
 <summary>Windows</summary>
 
