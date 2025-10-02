@@ -37,10 +37,25 @@ Unfinished
     <summary>Manually (Debian Trixie)</summary>
 
   In a terminal, run:
-  * `apt-get update`
-  * `apt-get install -y ffmpeg libportaudio2`
-  * `wget https://github.com/Ethorbit/SoundPrompt/releases/download/v0.1.0/soundprompt-0.1.0-py3-none-any.whl`
-  * `pip install --user soundprompt-0.1.0-py3-none-any.whl`
-  * `soundprompt --load /my/library`
+
+```
+apt-get update
+```
+ 
+```
+apt-get install -y ffmpeg libportaudio2
+```
+
+```
+wget https://github.com/Ethorbit/SoundPrompt/releases/download/v0.1.0/soundprompt-0.1.0-py3-none-any.whl
+```
+
+```
+pip install --user soundprompt-0.1.0-py3-none-any.whl
+```
+
+```
+soundprompt --load /my/library
+```
   </details>
 </details>
