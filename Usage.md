@@ -10,6 +10,10 @@
 
 * After loading, type something that resembles the sound you want to hear (e.g. explode)
 
+### ⚙️ Configuring
+
+Unfinished
+
 ### 🎤 Routing to Your Apps
 SoundPrompt does not create a virtual microphone; it simply plays sounds through the device's primary output device.
 To use it in apps like Discord, Zoom, OBS, etc., you’ll need a **virtual audio input device/loopback** to route the sound as if it were coming from a microphone.
