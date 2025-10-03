@@ -39,9 +39,6 @@ That last Powershell command will print something like:
        ```
        soundprompt
        ```
-
-Unfinished
-
 </details>
 
 <details>
