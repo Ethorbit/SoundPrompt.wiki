@@ -12,7 +12,13 @@ Prerequisites:
    cd $HOME
    ```
    ```
-
+   Invoke-WebRequest -Uri "https://github.com/Ethorbit/SoundPrompt/releases/download/v0.1.0/soundprompt-0.1.0-py3-none-any.whl" -OutFile "soundprompt-0.1.0-py3-none-any.whl"
+   ```
+   ```
+   pip install --user soundprompt-0.1.0-py3-none-any.whl
+   ```
+   ```
+   soundprompt
    ```
 
 Unfinished
