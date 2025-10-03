@@ -27,6 +27,9 @@ Unfinished
    ```
    pip3 install --user soundprompt-0.1.0-py3-none-any.whl
    ```
+   ```
+   soundprompt
+   ```
 
 
 </details>
@@ -56,7 +59,7 @@ pip install --user soundprompt-0.1.0-py3-none-any.whl
 ```
 
 ```
-soundprompt --load /my/library
+soundprompt
 ```
   </details>
 
