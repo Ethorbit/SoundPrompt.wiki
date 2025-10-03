@@ -18,8 +18,26 @@ Prerequisites:
    pip install --user soundprompt-0.1.0-py3-none-any.whl
    ```
    ```
-   soundprompt
+   python -m site --user-base
    ```
+That last Powershell command will print something like:
+   > C:\Users\YourName\AppData\Roaming\Python\Python311
+
+   Your scripts are in:
+   > C:\Users\YourName\AppData\Roaming\Python\Python311\Scripts
+
+   Add this folder to your PATH permanently:
+
+   * Open Start → Edit the system environment variables → Environment Variables
+
+   * Under User variables, select Path → Edit → New
+
+   * Paste the Scripts folder path
+
+   * Click OK to save
+       ```
+       soundprompt
+       ```
 
 Unfinished
 
