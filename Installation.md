@@ -1,10 +1,19 @@
 Prerequisites:
-* [Python 3.11](https://www.python.org/downloads/)
+* [Python 3.11](https://www.python.org/downloads/release/python-3111/) or later
 * [Pip](https://pypi.org/project/pip/)
 
 
 <details>
 <summary>Windows</summary>
+
+* [Download FFmpeg](https://www.ffmpeg.org/download.html)
+* Open Powershell:
+   ```
+   cd $HOME
+   ```
+   ```
+
+   ```
 
 Unfinished
 
@@ -15,6 +24,9 @@ Unfinished
 
 * Install: [Homebrew](https://brew.sh/)
 * In the terminal, run:
+   ```
+   cd $HOME
+   ```
    ```
    brew update
    ```
@@ -42,6 +54,9 @@ Unfinished
 
   In a terminal, run:
 
+```
+cd $HOME
+```
 ```
 apt-get update
 ```
