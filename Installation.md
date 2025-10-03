@@ -36,6 +36,8 @@ That last Powershell command will print something like:
    * Paste the Scripts folder path
 
    * Click OK to save
+
+   * Re-open Powershell
        ```
        soundprompt
        ```
