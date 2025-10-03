@@ -6,6 +6,7 @@ Prerequisites:
 <details>
 <summary>Windows</summary>
 
+* [Download Microsoft Visual C++](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist)
 * [Download FFmpeg](https://www.ffmpeg.org/download.html)
 * Open Powershell:
    ```
