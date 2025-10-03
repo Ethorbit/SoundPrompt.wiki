@@ -37,10 +37,11 @@ That last Powershell command will print something like:
 
    * Click OK to save
 
-   * Re-open Powershell
-       ```
-       soundprompt
-       ```
+   Re-open Powershell:
+
+   ```
+   soundprompt
+   ```
 </details>
 
 <details>
