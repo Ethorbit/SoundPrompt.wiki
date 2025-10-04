@@ -13,10 +13,10 @@ Prerequisites:
    cd $HOME
    ```
    ```
-   Invoke-WebRequest -Uri "https://github.com/Ethorbit/SoundPrompt/releases/download/v0.1.0/soundprompt-0.1.0-py3-none-any.whl" -OutFile "soundprompt-0.1.0-py3-none-any.whl"
+   Invoke-WebRequest -Uri "https://github.com/Ethorbit/SoundPrompt/releases/download/v0.1.1/soundprompt-0.1.1-py3-none-any.whl" -OutFile "soundprompt-0.1.1-py3-none-any.whl"
    ```
    ```
-   pip install --user soundprompt-0.1.0-py3-none-any.whl
+   pip install --user soundprompt-0.1.1-py3-none-any.whl
    ```
    ```
    python -m site --user-base
@@ -59,10 +59,10 @@ That last Powershell command will print something like:
    brew install ffmpeg portaudio wget
    ```
    ```
-   wget https://github.com/Ethorbit/SoundPrompt/releases/download/v0.1.0/soundprompt-0.1.0-py3-none-any.whl
+   wget https://github.com/Ethorbit/SoundPrompt/releases/download/v0.1.1/soundprompt-0.1.1-py3-none-any.whl
    ```
    ```
-   pip3 install --user soundprompt-0.1.0-py3-none-any.whl
+   pip3 install ./*.whl
    ```
    ```
    soundprompt
@@ -91,11 +91,11 @@ apt-get install -y ffmpeg libportaudio2 wget
 ```
 
 ```
-wget https://github.com/Ethorbit/SoundPrompt/releases/download/v0.1.0/soundprompt-0.1.0-py3-none-any.whl
+wget https://github.com/Ethorbit/SoundPrompt/releases/download/v0.1.1/soundprompt-0.1.1-py3-none-any.whl
 ```
 
 ```
-pip install --user soundprompt-0.1.0-py3-none-any.whl
+pip install --user ./*.whl
 ```
 
 ```
