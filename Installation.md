@@ -47,6 +47,8 @@ That last Powershell command will print something like:
 <details>
 <summary>macOS</summary>
 
+These steps might be incorrect as I do have macOS install to test currently:
+
 * Install: [Homebrew](https://brew.sh/)
 * In the terminal, run:
    ```
