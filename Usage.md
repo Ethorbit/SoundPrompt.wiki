@@ -20,7 +20,9 @@
 
   On Linux: `$HOME/.config/soundprompt/config.toml`
 
-* Edit it
+* Edit the options to your liking
+
+(Unfinished)
 
 ### 🎤 Routing to Your Apps
 SoundPrompt does not create a virtual microphone; it simply plays sounds through the device's primary output device.
