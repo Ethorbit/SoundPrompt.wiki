@@ -12,7 +12,15 @@
 
 ### ⚙️ Configuring
 
-Unfinished
+* Run the program at least once to generate a config
+
+* Find the config
+
+  On Windows: `C:\Users\YourUserName\AppData\Roaming\soundprompt`
+
+  On Linux: `$HOME/.config/soundprompt`
+
+* Edit it
 
 ### 🎤 Routing to Your Apps
 SoundPrompt does not create a virtual microphone; it simply plays sounds through the device's primary output device.
