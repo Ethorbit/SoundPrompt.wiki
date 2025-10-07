@@ -16,9 +16,9 @@
 
 * Find the config
 
-  On Windows: `C:\Users\YourUserName\AppData\Roaming\soundprompt`
+  On Windows: `C:\Users\YourUserName\AppData\Roaming\soundprompt\config.toml`
 
-  On Linux: `$HOME/.config/soundprompt`
+  On Linux: `$HOME/.config/soundprompt/config.toml`
 
 * Edit it
 
