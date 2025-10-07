@@ -20,7 +20,7 @@
 
   On Linux: `$HOME/.config/soundprompt/config.toml`
 
-* Edit the options to your liking
+* Edit the values to your liking
 
 (Unfinished)
 
