@@ -13,10 +13,10 @@ Prerequisites:
    cd $HOME
    ```
    ```
-   Invoke-WebRequest -Uri "https://github.com/Ethorbit/SoundPrompt/releases/download/v0.1.4/soundprompt-0.1.4-py3-none-any.whl" -OutFile "soundprompt-0.1.4-py3-none-any.whl"
+   Invoke-WebRequest -Uri "https://github.com/Ethorbit/SoundPrompt/releases/download/v0.1.5/soundprompt-0.1.5-py3-none-any.whl" -OutFile "soundprompt-0.1.5-py3-none-any.whl"
    ```
    ```
-   pip install --user soundprompt-0.1.4-py3-none-any.whl
+   pip install --user soundprompt-0.1.5-py3-none-any.whl
    ```
    ```
    python -m site --user-base
@@ -61,7 +61,7 @@ These steps might be incorrect as I do not have macOS to test currently:
    brew install ffmpeg portaudio wget
    ```
    ```
-   wget https://github.com/Ethorbit/SoundPrompt/releases/download/v0.1.4/soundprompt-0.1.4-py3-none-any.whl
+   wget https://github.com/Ethorbit/SoundPrompt/releases/download/v0.1.5/soundprompt-0.1.5-py3-none-any.whl
    ```
    ```
    pip3 install ./*.whl
@@ -93,7 +93,7 @@ apt-get install -y ffmpeg libportaudio2 wget
 ```
 
 ```
-wget https://github.com/Ethorbit/SoundPrompt/releases/download/v0.1.4/soundprompt-0.1.4-py3-none-any.whl
+wget https://github.com/Ethorbit/SoundPrompt/releases/download/v0.1.5/soundprompt-0.1.5-py3-none-any.whl
 ```
 
 ```
